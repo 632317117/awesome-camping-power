@@ -18,6 +18,7 @@ A curated list of **free tools, calculators, datasets, guides, and communities**
 - [RV Shore Power 30 vs 50 Amp](https://camppowercalc.com/en/calculator/rv-shore-power-30-vs-50-amp/) — What your hookup actually supports.
 - [Weekend Tent Camping Power](https://camppowercalc.com/en/calculator/weekend-tent-camping/) — Lightweight setups for non-electric sites.
 - [Vanlife Solar Generator](https://camppowercalc.com/en/calculator/vanlife-solar-generator/) — All-in-one station vs DIY build comparison.
+- [Generator Size Calculator](https://generator-size-calculator-sigma.vercel.app/) — Add up the appliances you want to run and get running watts, the biggest motor-start peak, and the generator size class you need. Free, no sign-up.
 
 ## 📚 Guides & Deep Dives
 
