@@ -18,6 +18,7 @@ A curated list of **free tools, calculators, datasets, guides, and communities**
 - [RV Shore Power 30 vs 50 Amp](https://camppowercalc.com/en/calculator/rv-shore-power-30-vs-50-amp/) — What your hookup actually supports.
 - [Weekend Tent Camping Power](https://camppowercalc.com/en/calculator/weekend-tent-camping/) — Lightweight setups for non-electric sites.
 - [Vanlife Solar Generator](https://camppowercalc.com/en/calculator/vanlife-solar-generator/) — All-in-one station vs DIY build comparison.
+- [Fallback Atlas Solar Panel Sizing & Tilt Calculator](https://fallbackatlas.com/solar-calculator/) — Estimates solar panel size, seasonal tilt, daily energy harvest and battery recharge time for off-grid power.
 
 ## 📚 Guides & Deep Dives
 
